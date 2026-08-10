@@ -301,21 +301,7 @@ p { max-width: var(--maxw-prose); }
 .quote figcaption { margin-top: var(--s3); font-size: var(--fs-small); color: var(--muted); }
 .stars { color: var(--gold-deep); letter-spacing: 2px; margin-bottom: var(--s3); }
 
-/* --- Forms --------------------------------------------------------------- */
-.field { display: grid; gap: 6px; margin-bottom: var(--s4); }
-.field label { font-size: var(--fs-small); font-weight: 600; }
-.field input, .field textarea, .field select {
-  width: 100%; min-height: 48px; padding: 12px var(--s3);
-  background: #fff; border: 1px solid var(--line); border-radius: 8px;
-}
-.field textarea { min-height: 140px; resize: vertical; }
-.field input:focus, .field textarea:focus, .field select:focus {
-  outline: 2px solid var(--gold-deep); outline-offset: 1px; border-color: transparent;
-}
 .form-note { font-size: var(--fs-small); color: var(--muted); }
-.form-status { margin-top: var(--s3); font-size: var(--fs-small); }
-.form-status[data-state="error"] { color: #8C2F2F; }
-.form-status[data-state="ok"] { color: #2E5B36; }
 
 /* --- FAQ / prose --------------------------------------------------------- */
 .prose { max-width: var(--maxw-prose); }

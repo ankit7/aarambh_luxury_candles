@@ -131,24 +131,4 @@
     });
   }
 
-  /* Newsletter / contact forms — no backend wired yet, so hand off to email.
-     Replace with a real endpoint before launch (see README). */
-  document.querySelectorAll("form[data-handoff]").forEach(function (form) {
-    var status = form.querySelector(".form-status");
-    form.addEventListener("submit", function (e) {
-      e.preventDefault();
-      var data = new FormData(form);
-      var email = (data.get("email") || "").toString().trim();
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
-        if (status) { status.dataset.state = "error"; status.textContent = "Please enter a valid email address."; }
-        return;
-      }
-      var subject = encodeURIComponent(form.getAttribute("data-subject") || "Website enquiry");
-      var lines = [];
-      data.forEach(function (v, k) { if (v) lines.push(k + ": " + v); });
-      window.location.href = form.getAttribute("data-handoff") +
-        "?subject=" + subject + "&body=" + encodeURIComponent(lines.join("\n"));
-      if (status) { status.dataset.state = "ok"; status.textContent = "Opening your email app…"; }
-    });
-  });
 })();

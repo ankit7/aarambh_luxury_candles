@@ -77,6 +77,7 @@ def icon(name):
         "gift": '<path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M3 9h18v3H3zM4.5 12h15v8h-15zM12 9v11M12 9S9.5 4 7.5 5.5 9.5 9 12 9m0 0s2.5-5 4.5-3.5S14.5 9 12 9"/>',
         "truck": '<path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M2 6h12v10H2zM14 9h4l3 3v4h-7z"/><circle cx="6" cy="18" r="1.8" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17" cy="18" r="1.8" fill="none" stroke="currentColor" stroke-width="1.6"/>',
         "check": '<path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="m4 12 5 5L20 6"/>',
+        "mail": '<path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M4 5h16v14H4z"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="m4 6 8 7 8-7"/>',
     }
     return f'<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">{paths[name]}</svg>'
 
@@ -710,57 +711,23 @@ def build_contact(C):
 <div class="wrap crumbs"><nav aria-label="Breadcrumb"><ol>
 <li><a href="/">Home</a></li><li aria-current="page">Contact</li></ol></nav></div>
 <section class="section">
-  <div class="wrap split">
-    <div>
-      <span class="label">Contact</span>
-      <h1 style="margin:var(--s3) 0 var(--s4)">Talk to the studio.</h1>
-      <p class="lede">WhatsApp is the fastest way to reach us &mdash; that's where orders,
-      photographs and delivery updates all happen. We usually reply within a few hours.</p>
-      <div class="pdp__actions">
-        <a class="btn btn--primary" href="{wa_link('Hello Aarambh!')}" target="_blank" rel="noopener">{icon('whatsapp')} {SITE['phone_display']}</a>
-        <a class="btn btn--secondary" href="mailto:{SITE['email']}">Email us</a>
-      </div>
-      <dl class="spec">
-        <div><dt>WhatsApp &amp; phone</dt><dd><a class="link-quiet" href="tel:{SITE['phone']}">{SITE['phone_display']}</a></dd></div>
-        <div><dt>Email</dt><dd><a class="link-quiet" href="mailto:{SITE['email']}">{SITE['email']}</a></dd></div>
-        <div><dt>Instagram</dt><dd><a class="link-quiet" href="{SITE['instagram']}" target="_blank" rel="noopener">{SITE['instagram_handle']}</a></dd></div>
-        <div><dt>Studio</dt><dd>{SITE['city']}, {SITE['region']}, India<br><span class="muted">By appointment only</span></dd></div>
-        <div><dt>Hours</dt><dd>Monday to Saturday, 10am &ndash; 7pm IST</dd></div>
-      </dl>
+  <div class="wrap" style="max-width:640px">
+    <span class="label">Contact</span>
+    <h1 style="margin:var(--s3) 0 var(--s4)">Talk to the studio.</h1>
+    <p class="lede">WhatsApp is the fastest way to reach us &mdash; that's where orders,
+    photographs and delivery updates all happen. We usually reply within a few hours.
+    For anything else, email works just as well.</p>
+    <div class="pdp__actions">
+      <a class="btn btn--primary" href="{wa_link('Hello Aarambh!')}" target="_blank" rel="noopener">{icon('whatsapp')} {SITE['phone_display']}</a>
+      <a class="btn btn--secondary" href="mailto:{SITE['email']}">{icon('mail')} Email us</a>
     </div>
-    <div>
-      <form class="reveal" data-handoff="mailto:{SITE['email']}" data-subject="Website enquiry"
-            style="background:var(--sand);padding:var(--s5);border-radius:var(--radius)">
-        <h2 style="font-size:1.5rem;margin-bottom:var(--s4)">Send us a message</h2>
-        <div class="field">
-          <label for="name">Your name</label>
-          <input id="name" name="name" type="text" autocomplete="name" required>
-        </div>
-        <div class="field">
-          <label for="email">Email address</label>
-          <input id="email" name="email" type="email" autocomplete="email" required>
-        </div>
-        <div class="field">
-          <label for="subject">What's this about?</label>
-          <select id="subject" name="topic">
-            <option>An order I've placed</option>
-            <option>Bulk / corporate order</option>
-            <option>Wedding favours or return gifts</option>
-            <option>A custom scent</option>
-            <option>Something else</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="message">Message</label>
-          <textarea id="message" name="message" required
-            placeholder="Occasion, quantity and the date you need them by."></textarea>
-        </div>
-        <button class="btn btn--primary btn--block" type="submit">Send message</button>
-        <p class="form-status" role="status" aria-live="polite"></p>
-        <p class="form-note" style="margin-top:var(--s3)">This form opens your email app. For an
-        instant reply, message us on WhatsApp instead.</p>
-      </form>
-    </div>
+    <dl class="spec">
+      <div><dt>WhatsApp &amp; phone</dt><dd><a class="link-quiet" href="tel:{SITE['phone']}">{SITE['phone_display']}</a></dd></div>
+      <div><dt>Email</dt><dd><a class="link-quiet" href="mailto:{SITE['email']}">{SITE['email']}</a></dd></div>
+      <div><dt>Instagram</dt><dd><a class="link-quiet" href="{SITE['instagram']}" target="_blank" rel="noopener">{SITE['instagram_handle']}</a></dd></div>
+      <div><dt>Studio</dt><dd>{SITE['city']}, {SITE['region']}, India<br><span class="muted">By appointment only</span></dd></div>
+      <div><dt>Hours</dt><dd>Monday to Saturday, 10am &ndash; 7pm IST</dd></div>
+    </dl>
   </div>
 </section>
 

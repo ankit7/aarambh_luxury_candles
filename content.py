@@ -316,15 +316,13 @@ PRIVACY = {
             [
                 "Your name, phone number, delivery address and email address, when you give them to "
                 "us to place an order or make an enquiry.",
-                "Your email address, if you subscribe to our updates.",
                 "Basic, anonymous usage statistics about how this website is used.",
             ],
         ),
         (
             "Why we collect it",
             [
-                "To take, make and deliver your order, to answer your questions, and — only if you "
-                "have asked for it — to send you occasional updates about new candles.",
+                "To take, make and deliver your order, and to answer your questions.",
                 "We do not use your information to build advertising profiles.",
             ],
         ),
@@ -345,8 +343,7 @@ PRIVACY = {
         (
             "How long we keep it",
             [
-                "Order records are kept as long as we are required to for tax and accounting. "
-                "Newsletter subscriptions are kept until you unsubscribe.",
+                "Order records are kept as long as we are required to for tax and accounting.",
             ],
         ),
         (

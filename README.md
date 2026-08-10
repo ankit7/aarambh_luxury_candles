@@ -125,9 +125,10 @@ do more for how expensive the brand looks than any code in here.
 - **A cart and checkout.** Every order runs through WhatsApp, which is what your
   current business already does. Adding a payment gateway means GST handling,
   refunds and a real returns process — a separate project.
-- **A working newsletter/contact backend.** Both forms currently hand off to the
-  user's email client. Point them at Formspree, Netlify Forms or your existing
-  Supabase table when you're ready — see `data-handoff` in `js/main.js`.
+- **A contact form.** Deliberately left out — the contact page is WhatsApp and
+  a `mailto:` link only, since that's already how your orders and enquiries
+  flow. Add a form back (Formspree, Netlify Forms, your own endpoint) if you
+  later want a non-email fallback.
 - **The admin panel.** Your current site has a Supabase-backed CMS. This build
   edits products in `data/products.json` instead.
 
