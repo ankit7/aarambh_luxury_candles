@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /assets/img/products/_sheet.html
+
+Sitemap: https://www.aarambhluxurycandles.com/sitemap.xml

@@ -1,0 +1,289 @@
+[
+  {
+    "id": "blooming-petals",
+    "name": "Blooming Petals",
+    "category": "floral",
+    "price": "₹59–99",
+    "tagline": "Fresh blossoms that fill the air with floral charm.",
+    "fragrance": "Floral",
+    "type": "Daisy/Sunflower/Rose/Tulip/Peony",
+    "waxType": "100% natural soy & apricot kernel blend",
+    "image": "/products/Bouquet.jpeg",
+    "images": [
+      "/products/Bouquet.jpeg",
+      "/products/Red Bouquet.jpeg",
+      "/products/1.jpeg"
+    ]
+  },
+  {
+    "id": "flora-charm",
+    "name": "Flora Charm – Return Gift",
+    "category": "floral",
+    "price": "₹99–499",
+    "tagline": "A delicate bouquet of fresh flowers.",
+    "fragrance": "Floral",
+    "type": "Daisy/Sunflower/Rose/Tulip/Peony",
+    "waxType": "100% natural soy blend",
+    "image": "/products/Red Bouquet.jpeg",
+    "images": [
+      "/products/Red Bouquet.jpeg",
+      "/products/Bouquet.jpeg",
+      "/products/CYIG7998.PNG"
+    ]
+  },
+  {
+    "id": "peony-whisper",
+    "name": "Peony Whisper Candle",
+    "category": "floral",
+    "price": "₹599 (pack of two)",
+    "tagline": "A soft graceful peony fragrance that blooms with elegance.",
+    "fragrance": "Lavender & Peach",
+    "waxType": "Soy wax blend",
+    "image": "/products/1.jpeg",
+    "images": [
+      "/products/1.jpeg",
+      "/products/CYIG7998.PNG",
+      "/products/D55FE907-2C53-4CEF-8AD9-1B777E8BAF2F.PNG"
+    ]
+  },
+  {
+    "id": "lavender-rose-mist",
+    "name": "Lavender Rose Mist",
+    "category": "floral",
+    "price": "₹499 (pack of two small glasses)",
+    "tagline": "A delicate and calming lavender and strawberry fragrance.",
+    "fragrance": "Lavender & Strawberry",
+    "waxType": "Soy wax blend",
+    "image": "/products/Lavneder Starwberry combo.jpeg",
+    "images": [
+      "/products/Lavneder Starwberry combo.jpeg",
+      "/products/DEF73C11-51D8-457E-9028-42827E4F0DDB.PNG",
+      "/products/WhatsApp Image 2026-05-12 at 20.49.01.jpeg"
+    ]
+  },
+  {
+    "id": "velvet-berry-mist",
+    "name": "Velvet Berry Mist",
+    "category": "fruity",
+    "price": "₹259",
+    "tagline": "A smooth, luxurious blend of strawberries and lavender.",
+    "fragrance": "Strawberry & Lavender",
+    "waxType": "Soy wax blend",
+    "image": "/products/2.jpeg",
+    "images": [
+      "/products/2.jpeg",
+      "/products/5.jpeg",
+      "/products/10.jpeg"
+    ]
+  },
+  {
+    "id": "ruby-red-mist",
+    "name": "Ruby Red Mist",
+    "category": "fruity",
+    "price": "₹199 (each glass)",
+    "tagline": "A vibrant scent that glows with passion and elegance.",
+    "fragrance": "Strawberry & Lavender",
+    "waxType": "Soy wax blend",
+    "image": "/products/5.jpeg",
+    "images": [
+      "/products/5.jpeg",
+      "/products/2.jpeg",
+      "/products/10.jpeg"
+    ]
+  },
+  {
+    "id": "imperial-glow",
+    "name": "Imperial Glow",
+    "category": "fruity",
+    "price": "₹899 (pack of two)",
+    "tagline": "A sophisticated glow that exudes richness and charm.",
+    "fragrance": "Lavender & Strawberry",
+    "waxType": "Soy wax blend",
+    "image": "/products/10.jpeg",
+    "images": [
+      "/products/10.jpeg",
+      "/products/5.jpeg",
+      "/products/2.jpeg"
+    ]
+  },
+  {
+    "id": "cola-mist",
+    "name": "Cola Mist",
+    "category": "fruity",
+    "price": "₹279",
+    "tagline": "An expression of timeless cola and premium ice cube toppings.",
+    "fragrance": "Coffee/Apple Cinnamon",
+    "waxType": "Gel & Soy wax blend",
+    "image": "/products/Coca Cola.jpeg",
+    "images": [
+      "/products/Coca Cola.jpeg",
+      "/products/Matcha.jpeg",
+      "/products/120 ML FROASTER.jpeg"
+    ]
+  },
+  {
+    "id": "matcha-mist",
+    "name": "Matcha Mist",
+    "category": "fruity",
+    "price": "₹279",
+    "tagline": "An expression of timeless matcha and premium ice cube toppings.",
+    "fragrance": "Lavender/Vanilla/Coffee",
+    "waxType": "Gel & Soy wax blend",
+    "image": "/products/Matcha.jpeg",
+    "images": [
+      "/products/Matcha.jpeg",
+      "/products/Coca Cola.jpeg",
+      "/products/120 ML FROASTER.jpeg"
+    ]
+  },
+  {
+    "id": "aqua-mist",
+    "name": "Aqua Mist",
+    "category": "earthy",
+    "price": "₹259",
+    "tagline": "A fresh breezy ocean inspired scent.",
+    "fragrance": "Ocean",
+    "waxType": "Soy wax blend",
+    "image": "/products/11.jpeg",
+    "images": [
+      "/products/11.jpeg",
+      "/products/HYWP7936.PNG",
+      "/products/LCWZ1947.PNG"
+    ]
+  },
+  {
+    "id": "timeless-flame",
+    "name": "Timeless Flame",
+    "category": "earthy",
+    "price": "₹799 (pack of two)",
+    "tagline": "A classic candle for warmth and elegance.",
+    "fragrance": "Choco Coffee & Aud",
+    "waxType": "Soy wax blend",
+    "image": "/products/19.jpeg",
+    "images": [
+      "/products/19.jpeg",
+      "/products/DCEK3111.JPEG",
+      "/products/Royal Urli.jpeg"
+    ]
+  },
+  {
+    "id": "matki-bloom",
+    "name": "Matki Bloom",
+    "category": "earthy",
+    "price": "₹449",
+    "tagline": "A pot candle blending rustic beauty with natural charm.",
+    "fragrance": "Sandalwood & Wet Earth",
+    "waxType": "Soy wax blend",
+    "image": "/products/DCEK3111.JPEG"
+  },
+  {
+    "id": "royal-urli-combo",
+    "name": "The Royal Urli – Combo",
+    "category": "earthy",
+    "price": "₹399 (pack of two)",
+    "tagline": "A statement of heritage and sophisticated living.",
+    "fragrance": "Lemongrass & Aud",
+    "waxType": "Soy wax blend",
+    "image": "/products/Royal Urli.jpeg"
+  },
+  {
+    "id": "black-velvet",
+    "name": "Black Velvet",
+    "category": "earthy",
+    "price": "₹599",
+    "tagline": "A rich velvety aroma for moments of indulgence.",
+    "fragrance": "Vanilla & Coffee",
+    "waxType": "Soy wax blend",
+    "image": "/products/Choco Coffee Blue Glass.jpeg"
+  },
+  {
+    "id": "emerald-glow",
+    "name": "Emerald Glow",
+    "category": "earthy",
+    "price": "₹499",
+    "tagline": "A luxurious candle radiating sophistication and serenity.",
+    "fragrance": "Lemongrass & Sandalwood Musk",
+    "waxType": "Soy wax blend",
+    "image": "/products/DGWU6304.JPG"
+  },
+  {
+    "id": "coffee-mist",
+    "name": "Coffee Mist",
+    "category": "earthy",
+    "price": "₹249",
+    "tagline": "An expression of timeless coffee and premium ice cube toppings.",
+    "fragrance": "Coffee/Apple Cinnamon",
+    "waxType": "Gel & Soy wax blend",
+    "image": "/products/120 ML FROASTER.jpeg"
+  },
+  {
+    "id": "classic-ace",
+    "name": "Classic Ace",
+    "category": "novelty",
+    "price": "₹799",
+    "tagline": "Simple, elegant, effortlessly timeless ceramic candle.",
+    "fragrance": "Lemongrass/Apple Cinnamon",
+    "waxType": "Soy wax blend",
+    "image": "/products/Yankee JAR.jpeg"
+  },
+  {
+    "id": "cuddles-candles",
+    "name": "Cuddles & Candles",
+    "category": "novelty",
+    "price": "₹999",
+    "tagline": "A heart-warming gift of fragrance, blooms & love.",
+    "fragrance": "Choco Coffee & Orchid",
+    "waxType": "Soy wax blend",
+    "image": "/products/Pink hamper.jpeg"
+  },
+  {
+    "id": "tiny-treasure",
+    "name": "Tiny Treasure – Gift",
+    "category": "gift-sets",
+    "price": "₹399 (pack of 4 mini jars)",
+    "tagline": "A beautifully crafted candle made for meaningful gifting.",
+    "fragrance": "4 fragrance types",
+    "waxType": "Soy wax blend",
+    "image": "/products/Tealight R & L.jpeg"
+  },
+  {
+    "id": "signature-black-combo",
+    "name": "Signature Black – Combo",
+    "category": "gift-sets",
+    "price": "₹759 (one matte glass + tin box)",
+    "tagline": "An expression of timeless beauty and craftsmanship.",
+    "fragrance": "Lavender/Vanilla/Coffee",
+    "waxType": "Soy wax blend",
+    "image": "/products/IMG_E6233.JPG"
+  },
+  {
+    "id": "luminous-hamper",
+    "name": "Luminous Hamper",
+    "category": "gift-sets",
+    "price": "₹1,999 (pack of 4)",
+    "tagline": "An exclusive selection designed to inspire and delight.",
+    "fragrance": "Earthy, Peach & Aud",
+    "waxType": "Soy wax blend",
+    "image": "/products/ROLLY POLLU.jpeg"
+  },
+  {
+    "id": "blossom-bliss-hamper",
+    "name": "Blossom & Bliss Hamper",
+    "category": "gift-sets",
+    "price": "₹1,599 (bell jar + U-shape glass + 2 flowers + teddy)",
+    "tagline": "A charming collection of fragrance, flower, and warmth.",
+    "fragrance": "Vanilla/Lemongrass/Coffee",
+    "waxType": "Soy wax blend",
+    "image": "/products/21B01A22-71AE-4B95-AB0F-41E14826C9A7.PNG"
+  },
+  {
+    "id": "luxe-collection",
+    "name": "Luxe Collection",
+    "category": "gift-sets",
+    "price": "₹1,699",
+    "tagline": "Eight unique candle creations, curated to inspire.",
+    "fragrance": "Options available",
+    "waxType": "Soy wax blend",
+    "image": "/products/58D2E616-E905-45E0-A96D-5A312D416543.PNG"
+  }
+]
