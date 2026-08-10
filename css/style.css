@@ -220,7 +220,12 @@ p { max-width: var(--maxw-prose); }
   .grid { grid-template-columns: repeat(2, 1fr); gap: var(--s4) var(--s3); }
 }
 
-.card { display: flex; flex-direction: column; height: 100%; }
+.card {
+  display: flex; flex-direction: column; height: 100%; position: relative;
+  min-width: 0; /* grid items default to a content-based auto minimum; the
+    nowrap scent label below would otherwise force this track wider than its
+    fair share and push the 2-column mobile grid past the viewport. */
+}
 .card__media {
   position: relative; overflow: hidden; border-radius: var(--radius);
   background: var(--sand); aspect-ratio: 1 / 1;
@@ -240,7 +245,6 @@ p { max-width: var(--maxw-prose); }
 .card__title { font-size: var(--fs-h3); }
 .card__title a { text-decoration: none; }
 .card__title a::after { content: ""; position: absolute; inset: 0; } /* full-card click target */
-.card { position: relative; }
 .card__tag { font-size: var(--fs-small); color: var(--muted); margin-top: 6px; }
 .card__foot {
   display: flex; align-items: baseline; justify-content: space-between; gap: var(--s2);
